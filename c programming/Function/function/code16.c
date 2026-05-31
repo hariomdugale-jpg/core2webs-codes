@@ -1,0 +1,19 @@
+#include <stdio.h>
+
+int fun(int x,int y){
+	printf("Start Fun\n");
+	return 10,20;
+}
+
+
+void main (){
+
+	printf("Start Main\n");
+
+	printf("%d\n",fun(10,20));
+	printf("End Main\n");
+
+
+
+
+}

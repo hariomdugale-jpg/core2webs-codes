@@ -1,0 +1,14 @@
+#include <stdio.h>
+void main (){
+	int x=10;
+
+	//refetencing 
+	int *ptr1= &x;
+
+	//deferencing 
+	printf("%d\n",*ptr1);
+	printf("%d\n",ptr1);   	//address
+	printf("%p\n",ptr1);   	//address
+	printf("%p\n",&x);   	//address
+
+}

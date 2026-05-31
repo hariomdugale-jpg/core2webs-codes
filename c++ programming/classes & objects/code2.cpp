@@ -1,0 +1,20 @@
+#include <iostream>
+
+class Demo {
+	
+	int x = 10;
+	int y = 20;
+
+	void fun(){
+
+		std::cout<<"in fun" << std::endl;
+	}
+
+};
+
+int main (){
+
+	std::cout<<x<<std::endl;
+	return 0;
+
+}
