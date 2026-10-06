@@ -10,7 +10,59 @@ LC0:
 	.align 2
 	.globl	__ZN4DemoC1Ev
 	.def	__ZN4DemoC1Ev;	.scl	2;	.type	32;	.endef
-__ZN4DemoC1Ev:
+__ZN4DemoC1Ev:/**
+ * Definition for singly-linked list.
+ * struct ListNode {
+ *     int val;
+ *     ListNode *next;
+ *     ListNode() : val(0), next(nullptr) {}
+ *     ListNode(int x) : val(x), next(nullptr) {}
+ *     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+class Solution {
+public:
+    ListNode* removeNodes(ListNode* head) {
+
+        if(!head){
+            return head;
+        }
+        
+        ListNode* prev = head;
+        ListNode* temp = head;
+       
+        while(prev->next){
+            ListNode* curr = prev->next;
+            ListNode* high = prev;
+            
+            while((curr && curr->next) && (head->val && curr->next->val) ){
+                if(high->val < curr->val){
+                   high = curr;
+ 
+                }
+                curr = curr->next;
+            }
+            if(high->val < curr->val){
+                   high = curr;
+ 
+                }
+                curr = curr->next;
+           
+            if(prev == head){
+                head = high;
+                prev = high;
+            }else{
+                temp->next = high;
+            }
+            temp = prev;
+            prev = prev -> next;
+
+        }
+        return head;
+       
+        
+    }
+};
 LFB1447:
 	.cfi_startproc
 	pushl	%ebp

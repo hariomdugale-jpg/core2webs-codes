@@ -1,3 +1,4 @@
+B
 
 
 #include <iostream>
@@ -500,20 +501,7 @@ class iterator{
 
 	BST<K,V>::iterator& operator++(){
 
-		if(ptr == NULL){
-
-			return *this;
-		}else{
-
-			if(ptr->left != NULL){
-
-
-			}
-
-		}
-
-
-
+		
 
 	}
 	 
